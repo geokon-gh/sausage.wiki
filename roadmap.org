@@ -8,6 +8,7 @@
 - Statitical analysis :: Determining areas of interest on the core and seeing mroe than just the element count change
 - Image processing :: on the optical scan to bring out areas of interest
 - Step size estimation :: using an optical scan, determine an estimate for an optimal step size
+- Scan evaluation :: very basic ways of flagging problematic areas and removing elements that the user thinks are too noisy
 
 * Broken pieces
 - /Working directory/ is non functional at the moment
