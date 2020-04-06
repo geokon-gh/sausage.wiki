@@ -1,0 +1,21 @@
+#+TITLE: Roadmap
+
+* New features
+- Overlapping scans ::  comparing across scans that rescan areas
+  + Do we still want to merge when scans overlap? (currently disabled)
+  + What kind of analysis can we do across .. for instances 2 scans? (any meaingful statistics? If so.. what can we do?)
+- New Displays of element counts :: Adding log view, geo-mean, log-log, etc.
+- Statitical analysis :: Determining areas of interest on the core and seeing mroe than just the element count change
+- Image processing :: on the optical scan to bring out areas of interest
+- Step size estimation :: using an optical scan, determine an estimate for an optimal step size
+
+* Broken pieces
+- /Working directory/ is non functional at the moment
+- Packaging the project into an executable is problematic
+  + Size is huge
+  + RAM usage is astronomical
+- Moving cores around is problematic
+  + When a cores moves too far and switches places with another the GUI's currently selecting cores switches. This is disorienting
+  + Typing in numbers a bit goofy - b/c as you type the core flies around and even worse.. the selection can switch (see previous bullet point)
+  + The full width view is off by a few pixels so there is a tiny amount of horizontal scroll
+  + All the pieces for a scroll-to-zoom are there, but it's unimplemented
