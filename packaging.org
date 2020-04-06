@@ -1,0 +1,20 @@
+#+TITLE: Packaging a JAR
+
+
+At the moment this is done in two steps
+
+1. 
+#+BEGIN_SRC shell
+clojure -Spom
+#+END_SRC
+
+2.
+#+BEGIN_SRC  shell
+clojure -A:depstar -m hf.depstar.uberjar the-jar-name.jar -C -m sausage.core
+#+END_SRC
+
+Sometimes the first step can be ommitted and then the second step terminates. If it doesn't work then you need to run both steps and ~step 2.~ will hang
+
+Upon exiting the resutling JAR is huge at ~200MB
+
+If you use something to open it and inspect it you will see several files/folders that can be manually removed to cut the final size done substantially: =libjfxwebkit.so= and =org/bytedeco/=. I'm sure many more can be removed.. but ultimately this step should be automatic
