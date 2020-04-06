@@ -13,7 +13,10 @@ clojure -Spom
 clojure -A:depstar -m hf.depstar.uberjar the-jar-name.jar -C -m sausage.core
 #+END_SRC
 
-Sometimes the first step can be ommitted and then the second step terminates. If it doesn't work then you need to run both steps and ~step 2.~ will hang
+Sometimes the first step can be ommitted and then the second step terminates. If it doesn't work then you need to run both steps and ~step 2.~ will hang at:
+#+BEGIN_SRC 
+Processing pom.xml for {sausage/sausage {:mvn/version "0.1.0"}}
+#+END_SRC
 
 Upon exiting the resutling JAR is huge at ~200MB
 
