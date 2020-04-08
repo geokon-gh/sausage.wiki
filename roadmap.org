@@ -24,3 +24,4 @@
   + When a cores moves too far and switches places with another the GUI's currently selecting cores switches. This is disorienting
   + Typing in numbers a bit goofy - b/c as you type the core flies around and even worse.. the selection can switch (see previous bullet point)
   + The full width view is off by a few pixels so there is a tiny amount of horizontal scroll
+- [[https://old.reddit.com/r/Clojure/comments/fw93gc/new_clojurians_ask_anything/fmsd06v/][Doesn't run]] on *Java 8* due to the SVG->JavaFX converter. Write my own batik interface eventually.. 
